@@ -1,0 +1,162 @@
+/* General Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,.08);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+#lang-switcher {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  padding: 120px 0;
+  background-color: #f8f9fa;
+}
+
+.hero h1 {
+  font-size: 3.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: #6c757d;
+}
+
+/* Features Section */
+.features {
+  padding: 100px 0;
+}
+
+.feature-icon {
+  font-size: 3rem;
+  color: #007bff;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  padding: 20px;
+  background-color: #e7f3ff;
+  border-radius: 50%;
+}
+
+/* Footer */
+.footer {
+  background-color: #343a40;
+  color: white;
+  padding: 40px 0;
+}
+
+/* RTL Specific Styles */
+html[dir="rtl"] body {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Testimonials Section */
+.testimonials {
+  background-color: #f8f9fa;
+  padding: 100px 0;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.testimonial-card p {
+  font-style: italic;
+}
+
+.testimonial-card .author {
+  font-weight: 600;
+  margin-top: 15px;
+  color: #555;
+}
+
+/* Pricing Section */
+.pricing {
+  padding: 100px 0;
+}
+
+.pricing-card {
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  border: 1px solid #e9ecef;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+}
+
+.pricing-card .plan-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.pricing-card .plan-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 20px 0;
+  color: #007bff;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.pricing-card ul li {
+  margin-bottom: 15px;
+}
+
+.pricing-card.pro-plan {
+    border-color: #007bff;
+}
+
+/* CTA Section */
+.cta {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
